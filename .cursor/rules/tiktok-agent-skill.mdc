@@ -1,0 +1,21 @@
+---
+description: Analyze TikTok video URLs, slideshows, and creator profiles with full frame & audio inspection.
+globs:
+alwaysApply: false
+---
+
+When the user provides a TikTok URL (`tiktok.com`, `vt.tiktok.com`, `vm.tiktok.com`) or `@username`:
+
+1. Fetch full metadata and creator profile:
+   ```bash
+   python3 scripts/tiktok_tool.py --url "<TIKTOK_URL>" --posts 5 --json
+   ```
+   For a profile or `@username`:
+   ```bash
+   python3 scripts/tiktok_tool.py --user "@<USERNAME>" --posts 10 --json
+   ```
+2. Download and inspect the full video (keyframes, storyboard grid, and speech transcript):
+   ```bash
+   python3 scripts/video_vision.py --url "<TIKTOK_URL>" --frames 12 --out ./tiktok_analysis --json
+   ```
+3. Inspect `./tiktok_analysis/storyboard.jpg` and key images in `frames/`, read `transcript.text` from `analysis.json`, and summarize both the full video content and the creator profile cleanly.

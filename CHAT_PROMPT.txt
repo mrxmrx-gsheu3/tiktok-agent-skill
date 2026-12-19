@@ -1,0 +1,21 @@
+=== نسخ ولصق لأي شات ذكاء اصطناعي (Gemini / ChatGPT / Claude) ===
+
+عندما أرسل لك رابط فيديو تيك توك أو اسم مستخدم (@username)، نفّذ التالي:
+1. إذا كان لديك صلاحية تشغيل بايثون وطرفية محلية (Claude Code / Gemini CLI / Codex / Cursor / Termux):
+   - شغّل: python3 scripts/tiktok_tool.py --url "<URL>" --posts 5 --json
+   - شغّل: python3 scripts/video_vision.py --url "<URL>" --frames 12 --out ./tiktok_analysis --json
+   - افحص صورة storyboard.jpg والإطارات والنص الصوتي، ثم اعرض: ملخص الفيديو من البداية للنهاية، الصوت/الكلام، الوصف والإحصائيات، ومعلومات الحساب كاملة.
+2. إذا كنت داخل تطبيق شات سحابي بدون طرفية:
+   - استخدم أداة البحث في الويب/جوجل المتاحة لديك للبحث عن رابط الفيديو و@username وأي معلومات عامة عنهما.
+   - اعرض كل ما تم العثور عليه بوضوح مع التمييز بين ما جاء من البحث وما يحتاج تشغيلاً محلياً.
+
+=== Copy-Paste Prompt for Any AI Chat (English) ===
+
+Whenever I send a TikTok video URL or @username:
+1. If you have local shell & Python access (Claude Code / Gemini CLI / Codex / Cursor / Termux):
+   - Run: python3 scripts/tiktok_tool.py --url "<URL>" --posts 5 --json
+   - Run: python3 scripts/video_vision.py --url "<URL>" --frames 12 --out ./tiktok_analysis --json
+   - Inspect storyboard.jpg, keyframes, and transcript, then return a full video summary, audio notes, metadata/stats, and creator profile.
+2. If you are in a cloud chat app without terminal access:
+   - Use your built-in web search to find public details about the TikTok URL and @username.
+   - Clearly separate verified web findings from parts requiring local execution.
